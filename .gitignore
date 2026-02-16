@@ -1,0 +1,45 @@
+HELP.md
+
+# Build outputs
+/target/
+/build/
+*.log
+*.tmp
+*.class
+
+# Maven wrapper
+.mvn/
+!.mvn/wrapper/
+!.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.properties
+
+# Preserve generated target/build inside sources
+!**/src/main/**/target/
+!**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# IDE/workspace
+.idea/
+*.iml
+*.iws
+*.ipr
+.settings/
+.factorypath
+.classpath
+.springBeans
+.sts4-cache
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
